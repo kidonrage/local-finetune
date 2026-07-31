@@ -1,0 +1,10 @@
+{"id": "eval_01", "model": "qwen2.5-coder:7b", "expected_label": "python", "model_answer": "{\"category\": \"python\"}", "parsed_label": "python", "format_valid": true, "correct": true}
+{"id": "eval_02", "model": "qwen2.5-coder:7b", "expected_label": "sql", "model_answer": "```json\n{\"category\": \"javascript\"}\n```", "parsed_label": null, "format_valid": false, "correct": false}
+{"id": "eval_03", "model": "qwen2.5-coder:7b", "expected_label": "csharp", "model_answer": "```json\n{\n  \"category\": \"csharp\"\n}\n```", "parsed_label": null, "format_valid": false, "correct": false}
+{"id": "eval_04", "model": "qwen2.5-coder:7b", "expected_label": "javascript", "model_answer": "```json\n{\n  \"category\": \"javascript\"\n}\n```", "parsed_label": null, "format_valid": false, "correct": false}
+{"id": "eval_05", "model": "qwen2.5-coder:7b", "expected_label": "javascript", "model_answer": "```json\n{\n  \"category\": \"javascript\"\n}\n```", "parsed_label": null, "format_valid": false, "correct": false}
+{"id": "eval_06", "model": "qwen2.5-coder:7b", "expected_label": "java", "model_answer": "```json\n{\"category\": \"java\"}\n```", "parsed_label": null, "format_valid": false, "correct": false}
+{"id": "eval_07", "model": "qwen2.5-coder:7b", "expected_label": "sql", "model_answer": "{\"category\": \"sql\"}", "parsed_label": "sql", "format_valid": true, "correct": true}
+{"id": "eval_08", "model": "qwen2.5-coder:7b", "expected_label": "javascript", "model_answer": "```json\n{\n  \"category\": \"javascript\"\n}\n```", "parsed_label": null, "format_valid": false, "correct": false}
+{"id": "eval_09", "model": "qwen2.5-coder:7b", "expected_label": "python", "model_answer": "{\"category\": \"python\"}", "parsed_label": "python", "format_valid": true, "correct": true}
+{"id": "eval_10", "model": "qwen2.5-coder:7b", "expected_label": "java", "model_answer": "{\"category\": \"java\"}", "parsed_label": "java", "format_valid": true, "correct": true}

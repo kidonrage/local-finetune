@@ -1,0 +1,10 @@
+{"id": "eval_01", "model": "qwen3:8b", "expected_category": "python", "model_answer": "{\"category\": \"python\"}", "parsed_category": "python", "format_valid": true, "correct": true}
+{"id": "eval_02", "model": "qwen3:8b", "expected_category": "sql", "model_answer": "{\"category\": \"javascript\"}", "parsed_category": "javascript", "format_valid": true, "correct": false}
+{"id": "eval_03", "model": "qwen3:8b", "expected_category": "csharp", "model_answer": "{\"category\": \"csharp\"}", "parsed_category": "csharp", "format_valid": true, "correct": true}
+{"id": "eval_04", "model": "qwen3:8b", "expected_category": "javascript", "model_answer": "{\"category\": \"javascript\"}", "parsed_category": "javascript", "format_valid": true, "correct": true}
+{"id": "eval_05", "model": "qwen3:8b", "expected_category": "javascript", "model_answer": "{\"category\": \"javascript\"}", "parsed_category": "javascript", "format_valid": true, "correct": true}
+{"id": "eval_06", "model": "qwen3:8b", "expected_category": "java", "model_answer": "{\"category\": \"java\"}", "parsed_category": "java", "format_valid": true, "correct": true}
+{"id": "eval_07", "model": "qwen3:8b", "expected_category": "sql", "model_answer": "{\"category\": \"sql\"}", "parsed_category": "sql", "format_valid": true, "correct": true}
+{"id": "eval_08", "model": "qwen3:8b", "expected_category": "javascript", "model_answer": "{\"category\": \"javascript\"}", "parsed_category": "javascript", "format_valid": true, "correct": true}
+{"id": "eval_09", "model": "qwen3:8b", "expected_category": "python", "model_answer": "{\"category\": \"python\"}", "parsed_category": "python", "format_valid": true, "correct": true}
+{"id": "eval_10", "model": "qwen3:8b", "expected_category": "java", "model_answer": "{\"category\": \"java\"}", "parsed_category": "java", "format_valid": true, "correct": true}

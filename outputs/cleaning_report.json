@@ -1,0 +1,29 @@
+{
+  "source_records": 60,
+  "cleaned_records": 60,
+  "removed": {},
+  "split": {
+    "train": 48,
+    "eval": 12
+  },
+  "train_distribution": {
+    "csharp": 10,
+    "sql": 10,
+    "python": 9,
+    "java": 10,
+    "javascript": 9
+  },
+  "eval_distribution": {
+    "python": 3,
+    "sql": 2,
+    "csharp": 2,
+    "javascript": 3,
+    "java": 2
+  },
+  "random_seed": 20260731,
+  "rules": {
+    "text_length": "40 to 3000 characters inclusive",
+    "duplicates": "case-insensitive exact duplicate after whitespace normalization",
+    "content": "question title and body must both be non-empty"
+  }
+}

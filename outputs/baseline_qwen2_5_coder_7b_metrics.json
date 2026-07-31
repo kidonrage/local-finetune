@@ -1,0 +1,12 @@
+{
+  "run_at": "2026-07-31T19:15:23.198963+00:00",
+  "model": "qwen2.5-coder:7b",
+  "model_type": "base local Ollama model; no fine-tuning applied",
+  "eval_examples": 10,
+  "accuracy": 0.4,
+  "correct": 4,
+  "format_compliance": 0.4,
+  "valid_format": 4,
+  "temperature": 0,
+  "thinking_disabled": true
+}

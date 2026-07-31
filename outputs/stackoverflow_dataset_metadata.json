@@ -1,0 +1,24 @@
+{
+  "dataset": "Stack Overflow technology-question classifier source collection",
+  "retrieved_at": "2026-07-31T18:57:14.868624+00:00",
+  "api_endpoint": "https://api.stackexchange.com/2.3/questions",
+  "site": "stackoverflow",
+  "selection": {
+    "classes": {
+      "python": "python",
+      "javascript": "javascript",
+      "java": "java",
+      "csharp": "c#",
+      "sql": "sql"
+    },
+    "per_class": 12,
+    "filters": [
+      "answered and open questions only",
+      "no competing target-language tag",
+      "combined title/body text length from 40 to 3000 characters",
+      "sorted by score descending"
+    ]
+  },
+  "record_count": 60,
+  "attribution": "Each JSONL row retains question_id, source_url, and content_license."
+}
